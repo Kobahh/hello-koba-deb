@@ -1,0 +1,10 @@
+Package: hello-koba
+Version: 1.0
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: Christian <l.kobaholic@gmail.com>
+Depends: python3
+Description: Prints a greeting from a hand-built package
+ A tiny Python script packaged as a .deb to practice
+ Debian packaging basics.
